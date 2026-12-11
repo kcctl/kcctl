@@ -268,7 +268,7 @@ If Kafka Connect does not come up, `docker compose -f <file> logs connect` shows
 ### Related Quarkus Guides
 
 - Picocli ([guide](https://quarkus.io/guides/picocli)): Develop command line applications with Picocli
-- Quarkus native apps ([guide](https://quarkus.io/guides/maven-tooling.html)): Develop native applications with Quarkus and GraalVM
+- Quarkus native apps ([guide](https://quarkus.io/guides/maven-tooling)): Develop native applications with Quarkus and GraalVM
 
 ## 🧸 License
 
